@@ -1,0 +1,6 @@
+[
+  { "name": "1-cover.png", "query": "?shot=cover&seed=7" },
+  { "name": "2-gear-choice.png", "query": "?shot=gear&seed=7" },
+  { "name": "3-return-changed.png", "query": "?shot=return&seed=7" },
+  { "name": "4-end.png", "query": "?shot=end&seed=7" }
+]
